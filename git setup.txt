@@ -4,5 +4,7 @@ git config --global --unset user.email
 git config --global user.name "satyam-navdiya-spec"
 git config --global user.email "satyamashokbhainavdiya@gmail.com"
 
-
+git add .
+git commit -m "change git setup.txt"
+git push origin main
 
