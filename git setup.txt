@@ -1,0 +1,8 @@
+git config --global --unset user.name
+git config --global --unset user.email
+
+git config --global user.name "satyam-navdiya-spec"
+git config --global user.email "satyamashokbhainavdiya@gmail.com"
+
+
+
